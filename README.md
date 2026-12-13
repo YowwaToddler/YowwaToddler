@@ -53,20 +53,6 @@
 <img href="https://codetime.dev" alt="CodeTime Badge" src="https://img.shields.io/endpoint?style=social&color=222&url=https%3A%2F%2Fapi.codetime.dev%2Fv3%2Fusers%2Fshield%3Fuid%3D33499">
 </p>
 
-
-
-
----
-
-### 🔥 GitHub Stats
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=YudaAldiansyah&theme=tokyonight&hide_border=true" alt="streak" />
-
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api?username=YudaAldiansyah&show_icons=true&theme=tokyonight&hide_border=true" alt="github stats" />
-</p>
-
 ---
 
 ### 🎧 Now Playing on Spotify
