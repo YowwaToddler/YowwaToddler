@@ -15,7 +15,7 @@
   <img src="https://komarev.com/ghpvc/?username=YudaAldiansyah&label=Profile%20views&color=0e75b6&style=flat" alt="YudaAldiansyah" />
 </p>
 
-- 💬 Ask me about **PHP, Laravel, Python, or Cybersecurity (Penetration Testing)**
+- 💬 Ask me about **PHP, Laravel, Python, Next.JS, React.js, Vue.js (Web Development) or Cybersecurity (Penetration Testing)**
 - 📫 Reach me at: [yudaaldiansyah04052008@gmail.com](mailto:yudaaldiansyah04052008@gmail.com)
 
 ---
